@@ -22,9 +22,9 @@ const Header = () => {
       name: 'Services', 
       href: '#services',
       dropdown: [
-        { name: 'Business Consultancy', href: '#consultancy' },
-        { name: 'Software Development', href: '#development' },
-        { name: 'Digital Marketing', href: '#marketing' },
+        { name: 'Business Consultancy', href: '#consultancy-detail' },
+        { name: 'Software Development', href: '#development-detail' },
+        { name: 'Digital Marketing', href: '#marketing-detail' },
         { name: 'Call Center', href: '#callcenter' }
       ]
     },

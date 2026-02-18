@@ -26,7 +26,7 @@ const Footer = () => {
           <div className="footer-section">
             <div className="footer-logo">Swift Support Hub</div>
             <p className="footer-description">
-              Providing exceptional business solutions and support services to help your company thrive in the digital age.
+              Driving digital transformation with innovative solutions and unparalleled support.
             </p>
             <div className="social-links">
               {socialLinks.map((social, index) => (
@@ -62,15 +62,15 @@ const Footer = () => {
             <div className="contact-info">
               <div className="contact-item">
                 <MapPin size={18} />
-                <span>123 Business District, City, State 12345</span>
+                <span>SHK HAMAD BIN MAJED AL QASSIMI, Al Khabeesi, Dubai, UAE</span>
               </div>
               <div className="contact-item">
                 <Phone size={18} />
-                <span>+1 (555) 123-4567</span>
+                <span>+971 56 930 2412</span>
               </div>
               <div className="contact-item">
                 <Mail size={18} />
-                <span>info@swiftsupporthub.com</span>
+                <span>shiftsupporthub541@gmail.com</span>
               </div>
             </div>
           </div>

@@ -66,7 +66,6 @@ const About = () => {
   };
 
   const stats = [
-    { number: "5+", label: "Years Experience" },
     { number: "200+", label: "Projects Completed" },
     { number: "98%", label: "Client Satisfaction" },
     { number: "24/7", label: "Support Available" }

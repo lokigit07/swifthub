@@ -12,46 +12,50 @@ const Services = () => {
 
   const services = [
     {
+      id: "consultancy",
       number: "01",
-      title: "Application Design",
-      icon: <Smartphone size={20} />,
-      description: "Creating intuitive and beautiful mobile and web applications that provide exceptional user experiences.",
-      features: ["Cross-Platform Design", "Progressive Web Apps", "Custom Themes", "UX Research", "Prototyping"],
-    },
-    {
-      number: "02",
-      title: "Web Development",
-      icon: <Globe size={20} />,
-      description: "Building responsive, high-performance websites and web applications using modern technologies.",
-      features: ["Responsive Design", "E-Commerce", "Web Apps", "API Integration", "Performance"],
-    },
-    {
-      number: "03",
-      title: "Software Solutions",
-      icon: <Code size={20} />,
-      description: "Developing custom software solutions tailored to your business needs and requirements.",
-      features: ["Custom Software", "API Development", "System Architecture", "Database Design", "Cloud"],
-    },
-    {
-      number: "04",
-      title: "Digital Marketing",
+      title: "Business Consultancy",
       icon: <BarChart3 size={20} />,
+      description: "Strategic planning and consulting to help your business grow and achieve its goals.",
+      features: ["Business Planning", "Market Analysis", "Growth Strategy", "Competitive Analysis", "Metrics"],
+    },
+    {
+      id: "development",
+      number: "02",
+      title: "Software Development",
+      icon: <Code size={20} />,
+      description: "Building responsive, high-performance websites and web applications using modern technologies.",
+      features: ["Custom Software", "Web Apps", "API Integration", "System Architecture", "Cloud Solutions"],
+    },
+    {
+      id: "marketing",
+      number: "03",
+      title: "Digital Marketing",
+      icon: <Globe size={20} />,
       description: "Data-driven digital marketing strategies to grow your online presence and drive conversions.",
       features: ["SEO Optimization", "Social Media", "PPC Campaigns", "Content Strategy", "Analytics"],
     },
     {
+      id: "callcenter",
+      number: "04",
+      title: "Call Center Services",
+      icon: <Smartphone size={20} />,
+      description: "Professional inbound and outbound call center services to support your customer needs.",
+      features: ["Customer Support", "Telemarketing", "Technical Support", "Multilingual Agents", "24/7 Coverage"],
+    },
+    {
       number: "05",
-      title: "UI/UX Design",
+      title: "Application Design",
       icon: <Palette size={20} />,
-      description: "Designing user-centered interfaces that are both beautiful and highly functional.",
-      features: ["User Research", "Wireframing", "Prototyping", "Visual Design", "Testing"],
+      description: "Creating intuitive and beautiful mobile and web applications that provide exceptional user experiences.",
+      features: ["UI/UX Design", "Prototyping", "Wireframing", "User Research", "Visual Design"],
     },
     {
       number: "06",
       title: "Business Strategy",
       icon: <Zap size={20} />,
-      description: "Strategic planning and consulting to help your business grow and achieve its goals.",
-      features: ["Business Planning", "Market Analysis", "Growth Strategy", "Competitive Analysis", "Metrics"],
+      description: "Comprehensive business strategy solutions to drive innovation and operational excellence.",
+      features: ["Process Optimization", "Change Management", "Risk Assessment", "Performance Management", "Scalability"],
     }
   ];
 
@@ -259,7 +263,7 @@ const Services = () => {
     }
   };
 
-  const headingWords = ["Expert", "Services", "We", "Provide"];
+  const headingWords = ["Expert Services", "We Provide"];
 
   return (
     <section id="services" className="section" ref={sectionRef}>
@@ -573,8 +577,13 @@ const Services = () => {
 
         .service-item.active {
           border-color: var(--deep-jade);
-          box-shadow: 0 12px 40px rgba(3, 70, 56, 0.2);
-          transform: translateY(-3px);
+          box-shadow: 0 12px 40px rgba(3, 70, 56, 0.15);
+          transform: translateY(-5px);
+        }
+
+        .service-item {
+          /* ... existing styles ... */
+          scroll-margin-top: 120px; /* Specific for service items */
         }
 
         .service-header {
@@ -827,8 +836,9 @@ const Services = () => {
               key={index}
               ref={el => itemsRef.current[index] = el}
               className={`service-item ${activeService === index ? 'active' : ''}`}
+              id={service.id}
             >
-              <div 
+              <div
                 className="service-header"
                 onClick={() => handleServiceClick(index)}
               >

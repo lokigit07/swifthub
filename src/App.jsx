@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
+import ServiceDetails from './components/ServiceDetails';
 import Reviews from './components/Reviews';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -44,6 +45,7 @@ function App() {
       <Hero />
       <About />
       <Services />
+      <ServiceDetails />
       <Reviews />
       <Contact />
       <Footer />

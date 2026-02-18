@@ -78,7 +78,7 @@ const Contact = () => {
               </div>
               <div className="contact-details">
                 <h4>Office Address</h4>
-                <p>Swift Support Hub LLC<br />Dubai, United Arab Emirates</p>
+                <p>Swift Support Hub LLC<br />SHK HAMAD BIN MAJED AL QASSIMI, Al Khabeesi, Dubai</p>
               </div>
             </div>
 
@@ -91,7 +91,7 @@ const Contact = () => {
               </div>
               <div className="contact-details">
                 <h4>Phone Number</h4>
-                <p>+971-XXX-XXXX<br />Available 24/7</p>
+                <p>+971 56 930 2412<br />Available 24/7</p>
               </div>
             </div>
 
@@ -104,11 +104,11 @@ const Contact = () => {
               </div>
               <div className="contact-details">
                 <h4>Email Address</h4>
-                <p>info@swiftsupporthub.com<br />Quick response guaranteed</p>
+                <p>shiftsupporthub541@gmail.com<br />Quick response guaranteed</p>
               </div>
             </div>
 
-            <a href="mailto:info@swiftsupporthub.com" className="contact-cta-button">
+            <a href="mailto:shiftsupporthub541@gmail.com" className="contact-cta-button">
               <Send size={18} />
               Send Message
             </a>
